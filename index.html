@@ -9,6 +9,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>
+    // Apply the saved or system theme before the page paints
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,9 +30,15 @@
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a href="assets/Talha-Shafique-CV.pdf" class="btn btn-secondary btn-sm" download>
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+        <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+      <a href="assets/Talha-Shafique-CV.pdf" class="btn btn-secondary btn-sm" download>
       Download CV
     </a>
+    </div>
   </div>
 </header>
 
@@ -326,6 +340,18 @@
   const tick = () => { clock.textContent = fmt.format(new Date()); };
   tick();
   setInterval(tick, 30000);
+  // Light and dark mode toggle
+  const toggle = document.querySelector('.theme-toggle');
+  const syncToggle = () => toggle.setAttribute('aria-label',
+    document.documentElement.dataset.theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+  syncToggle();
+  toggle.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem('theme', next);
+    syncToggle();
+  });
+
   // Screens gallery: banners open the full set of mockups for each project
   const P = 'assets/projects/', SH = 'assets/shots/';
   const seq = (dir, n) => Array.from({ length: n }, (_, i) => `${P}${dir}/${String(i + 1).padStart(2, '0')}.jpg`);
