@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talha Shafique · Mobile developer</title>
+  <meta name="description" content="Talha Shafique, mobile developer in Lahore building Android and Flutter apps with Kotlin, Jetpack Compose and Dart">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f1b16'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='14' font-weight='600' fill='%23f2b233' text-anchor='middle'%3ETS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="wordmark"><img class="nav-avatar" src="assets/avatar-pro.jpg" alt="" width="36" height="36">Talha Shafique</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="assets/Talha-Shafique-CV.pdf" class="btn btn-secondary btn-sm" download>
+      Download CV
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero wrap">
+    <div class="hero-text enter">
+      <p class="status">
+        <span class="status-dot" aria-hidden="true"></span>
+        Open to new roles
+        <span class="sep" aria-hidden="true">·</span>
+        <span class="mono">Lahore <time id="clock">--:--</time> PKT</span>
+      </p>
+      <h1>Mobile developer building Android and Flutter apps</h1>
+      <p class="lede">
+        Mobile application developer at Punjab Life Insurance in Lahore. Since 2024 I have shipped apps in Kotlin, Jetpack Compose and Flutter,
+        from truck booking with live maps to chat with voice and video calls.
+      </p>
+      <div class="actions">
+        <a href="#work" class="btn btn-primary">See the work</a>
+        <a href="https://wa.me/923035306755" class="btn btn-secondary" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Message on WhatsApp</a>
+      </div>
+    </div>
+
+    <figure class="hero-visual enter">
+      <img src="assets/hero.jpg" alt="Splash screens of My Book Shelf, Trucking Tracker and Velour" width="1280" height="1120">
+    </figure>
+  </section>
+
+  <!-- Selected work -->
+  <section id="work" class="section wrap">
+    <div class="section-head">
+      <h2>Selected work</h2>
+      <p class="section-note">Three apps I built end to end, with the source on GitHub</p>
+    </div>
+
+    <article class="feature">
+      <div class="feature-text">
+        <p class="meta"><span class="platform platform-android"></span>Android · Kotlin</p>
+        <h3>Trucking Tracker</h3>
+        <p>Book a truck, get a quote for the route and follow the shipment from pickup to delivery. Pick the vehicle, set pickup and drop-off cities on the map, and keep a history of every booking.</p>
+        <ul class="facts">
+          <li>Routes drawn with Google Maps Compose</li>
+          <li>Quotes and bookings over Retrofit with coroutines</li>
+          <li>Booking history stored offline in Room</li>
+        </ul>
+        <p class="stack mono">Jetpack Compose · MVVM · Hilt · Retrofit · Room</p>
+        <div class="feature-links">
+          <button class="btn btn-secondary btn-sm" type="button" data-gallery="trucking">See all 8 screens</button>
+          <a class="repo-link" href="https://github.com/Talha511/trucking-tracker" target="_blank" rel="noopener">View source <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+      <button class="feature-visual cover" type="button" data-gallery="trucking" aria-label="See all Trucking Tracker screens">
+        <img src="assets/projects/trucking/banner.jpg" alt="Trucking Tracker banner with home, route map and order confirmation screens" width="1280" height="668" loading="lazy">
+      </button>
+    </article>
+
+    <article class="feature">
+      <div class="feature-text">
+        <p class="meta"><span class="platform platform-android"></span>Android · Kotlin</p>
+        <h3>AeroTalk</h3>
+        <p>A real-time messenger with voice and video calls. Messages, media and call logs live in one place, with push notifications for new messages and incoming calls.</p>
+        <ul class="facts">
+          <li>HD voice and video calls through ZegoCloud</li>
+          <li>Real-time messages on Firebase Realtime Database</li>
+          <li>Sign-in, storage and push through Firebase and Supabase</li>
+        </ul>
+        <p class="stack mono">Jetpack Compose · MVVM · Clean Architecture · Hilt · Flow</p>
+        <div class="feature-links">
+          <button class="btn btn-secondary btn-sm" type="button" data-gallery="aerotalk">See all 4 screens</button>
+          <a class="repo-link" href="https://github.com/Talha511/AeroTalk-Chat-Messanger-App" target="_blank" rel="noopener">View source <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+      <button class="feature-visual cover" type="button" data-gallery="aerotalk" aria-label="See all AeroTalk screens">
+        <img src="assets/projects/aerotalk/banner.jpg" alt="AeroTalk banner with sign-in, chat list and conversation screens" width="1280" height="668" loading="lazy">
+      </button>
+    </article>
+
+    <article class="feature">
+      <div class="feature-text">
+        <p class="meta"><span class="platform platform-flutter"></span>Cross-platform · Flutter</p>
+        <h3>My Book Shelf</h3>
+        <p>My largest Flutter app: a personal library for people who read a lot. Add books, browse by genre, track what you are reading and open a reader with adjustable font size and theme.</p>
+        <ul class="facts">
+          <li>Reading status, favorites and reading history</li>
+          <li>Biometric sign-in and a language switcher</li>
+          <li>Offline data in Sqflite and secure storage</li>
+        </ul>
+        <p class="stack mono">Flutter · Dart · Riverpod · Clean Architecture · Sqflite</p>
+        <div class="feature-links">
+          <button class="btn btn-secondary btn-sm" type="button" data-gallery="bookshelf">See all 20 screens</button>
+          <a class="repo-link" href="https://github.com/Talha511/My-Book-Shelf-App" target="_blank" rel="noopener">View source <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+      <button class="feature-visual cover" type="button" data-gallery="bookshelf" aria-label="See all My Book Shelf screens">
+        <img src="assets/projects/bookshelf/banner.jpg" alt="My Book Shelf banner with sign-in, library and book screens" width="1280" height="668" loading="lazy">
+      </button>
+    </article>
+  </section>
+
+  <!-- More projects -->
+  <section class="section wrap">
+    <div class="section-head">
+      <h2>More projects</h2>
+      <a class="section-note link" href="https://github.com/Talha511?tab=repositories" target="_blank" rel="noopener">All repositories on GitHub</a>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <button class="cover" type="button" data-gallery="sneaker" aria-label="See all Sneaker Store screens">
+          <img src="assets/projects/sneaker/banner.jpg" alt="Sneaker Store banner" width="480" height="250" loading="lazy">
+        </button>
+        <div class="card-body">
+          <p class="meta"><span class="platform platform-flutter"></span>Flutter</p>
+          <h3>Sneaker Store</h3>
+          <p>Browse sneakers by brand, add pairs to a live cart and check out</p>
+          <p class="stack mono">Dart · Provider · Material 3</p>
+          <button class="card-link" type="button" data-gallery="sneaker">See 7 screens</button>
+        </div>
+      </article>
+      <article class="card">
+        <button class="cover" type="button" data-gallery="velour" aria-label="See all Velour screens">
+          <img src="assets/projects/velour/banner.jpg" alt="Velour banner" width="1280" height="668" loading="lazy">
+        </button>
+        <div class="card-body">
+          <p class="meta"><span class="platform platform-flutter"></span>Flutter</p>
+          <h3>Velour</h3>
+          <p>HD and live wallpapers with filters, a full-screen preview and one-tap set as wallpaper</p>
+          <p class="stack mono">Dart · ScreenUtil · Staggered grid</p>
+          <button class="card-link" type="button" data-gallery="velour">See 12 screens</button>
+        </div>
+      </article>
+      <article class="card">
+        <button class="cover" type="button" data-gallery="qr" aria-label="See all QR Ustaad screens">
+          <img src="assets/projects/qr/banner.jpg" alt="QR Ustaad banner" width="1280" height="668" loading="lazy">
+        </button>
+        <div class="card-body">
+          <p class="meta"><span class="platform platform-android"></span>Android</p>
+          <h3>QR Ustaad</h3>
+          <p>Scan QR codes and barcodes with the camera, create your own and keep a history</p>
+          <p class="stack mono">Compose · CameraX · ML Kit · ZXing</p>
+          <button class="card-link" type="button" data-gallery="qr">See 5 screens</button>
+        </div>
+      </article>
+      <article class="card">
+        <button class="cover" type="button" data-gallery="bakery" aria-label="See all Sweet Spot Bakery screens">
+          <img src="assets/projects/bakery/banner.jpg" alt="Sweet Spot Bakery banner" width="1280" height="668" loading="lazy">
+        </button>
+        <div class="card-body">
+          <p class="meta"><span class="platform platform-android"></span>Android</p>
+          <h3>Sweet Spot Bakery</h3>
+          <p>Bakery ordering and menu management with full create, read, update and delete</p>
+          <p class="stack mono">XML layouts · RecyclerView · ConstraintLayout</p>
+          <button class="card-link" type="button" data-gallery="bakery">See 4 screens</button>
+        </div>
+      </article>
+      <article class="card">
+        <button class="cover" type="button" data-gallery="todo" aria-label="See all To-do list screens">
+          <img src="assets/projects/todo/banner.jpg" alt="To-do list banner" width="1280" height="668" loading="lazy">
+        </button>
+        <div class="card-body">
+          <p class="meta"><span class="platform platform-flutter"></span>Flutter</p>
+          <h3>To-do list</h3>
+          <p>Add tasks, tick them off and swipe to delete</p>
+          <p class="stack mono">Dart · Material 3 · Slidable</p>
+          <button class="card-link" type="button" data-gallery="todo">See 6 screens</button>
+        </div>
+      </article>
+      <article class="card">
+        <button class="cover" type="button" data-gallery="techstore" aria-label="See all Tech Store screens">
+          <img src="assets/projects/techstore/banner.jpg" alt="Tech Store banner" width="1280" height="668" loading="lazy">
+        </button>
+        <div class="card-body">
+          <p class="meta"><span class="platform platform-android"></span>Android</p>
+          <h3>Tech Store</h3>
+          <p>Gadget shop with search, discounts and a product page that switches colour variants</p>
+          <p class="stack mono">Compose · MVVM · Coil · Flow</p>
+          <button class="card-link" type="button" data-gallery="techstore">See 6 screens</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Screens gallery -->
+  <dialog id="gallery" class="gallery" aria-labelledby="gallery-title">
+    <div class="gallery-head">
+      <div>
+        <h3 id="gallery-title">Project</h3>
+        <p class="mono gallery-count"></p>
+      </div>
+      <a class="repo-link gallery-repo" href="#" target="_blank" rel="noopener">View source <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <button class="gallery-close" type="button" aria-label="Close" autofocus>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="gallery-strip" tabindex="0"></div>
+  </dialog>
+
+<!-- Experience -->
+  <section id="experience" class="section wrap">
+    <div class="section-head">
+      <h2>Experience</h2>
+    </div>
+
+    <ol class="timeline">
+      <li class="job">
+        <p class="when mono">Jun 2026 – now</p>
+        <div>
+          <h3>Mobile Application Developer <span class="at">Punjab Life Insurance Company, Lahore</span></h3>
+          <p>Build cross-platform apps in Flutter and Dart on clean architecture with GetX for state. Integrate REST APIs with secure sign-in and account data, take part in architecture decisions, and profile and fix performance and production issues.</p>
+        </div>
+      </li>
+      <li class="job">
+        <p class="when mono">Feb 2026 – Jun 2026</p>
+        <div>
+          <h3>Mobile Application Developer <span class="at">Creamerz Soft, Lahore</span></h3>
+          <p>Built and maintained Flutter and Android apps. Wired up Supabase and Firebase for sign-in, real-time data and offline-first features, and worked with designers and backend engineers in sprints to ship releases.</p>
+        </div>
+      </li>
+      <li class="job">
+        <p class="when mono">Aug 2024 – Jan 2026</p>
+        <div>
+          <h3>Mobile Application Developer <span class="at">Innovex IT Solutions, Lahore</span></h3>
+          <p>Built Android and cross-platform apps with Jetpack Compose and Flutter on MVVM and Clean Architecture. Integrated REST APIs, Firebase and Room, and managed state with Riverpod.</p>
+        </div>
+      </li>
+      <li class="job">
+        <p class="when mono">Feb 2024 – Aug 2024</p>
+        <div>
+          <h3>Mobile App Developer intern <span class="at">Punjab Information Technology Board, Lahore</span></h3>
+          <p>Worked on Android and Flutter apps with Jetpack Compose, XML and Flutter under senior developers. Added Firebase Authentication, REST APIs and Room following clean architecture.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Skills + education -->
+  <section id="skills" class="section wrap split">
+    <div>
+      <div class="section-head">
+        <h2>Skills</h2>
+      </div>
+      <dl class="skills">
+        <div><dt>Android</dt><dd>Kotlin, Jetpack Compose, XML layouts, Room, Retrofit, Volley, Hilt</dd></div>
+        <div><dt>Flutter</dt><dd>Dart, GetX, Riverpod, Provider, Material 3</dd></div>
+        <div><dt>Backend services</dt><dd>Firebase, Supabase, REST APIs</dd></div>
+        <div><dt>Practice</dt><dd>MVVM, Clean Architecture, OOP, Git, Android Studio</dd></div>
+      </dl>
+    </div>
+    <div>
+      <div class="section-head">
+        <h2>Education</h2>
+      </div>
+      <div class="edu">
+        <h3>BS (Hons) Information Technology</h3>
+        <p>Arid Agriculture University, Rawalpindi</p>
+        <p class="muted">Final year project: FoodiesHub, a restaurant ordering app</p>
+      </div>
+      <div class="edu">
+        <h3>Intermediate in Computer Science</h3>
+        <p>District Public School &amp; College, Okara</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact wrap">
+    <div class="contact-inner">
+      <img class="avatar" src="assets/avatar-pro.jpg" alt="Talha Shafique" width="96" height="96" loading="lazy">
+      <div>
+        <h2>Building a mobile app? Let’s talk</h2>
+        <p class="lede">Message me on WhatsApp or send an email about the role or the app you have in mind, with a timeline if you have one.</p>
+        <div class="actions">
+          <a href="https://wa.me/923035306755" class="btn btn-primary" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>WhatsApp <span class="mono btn-meta">+92 303 5306755</span></a>
+          <a href="mailto:talhashafique583@gmail.com" class="btn btn-secondary">talhashafique583@gmail.com</a>
+        </div>
+        <ul class="socials">
+          <li><a href="assets/Talha-Shafique-CV.pdf" download>Download CV</a></li>
+          <li><a href="https://github.com/Talha511" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/talha-shafique-57a4bb390" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://x.com/Talhamirxa2" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer wrap">
+  <p>© 2026 Talha Shafique</p>
+  <p class="mono">Lahore, Pakistan</p>
+</footer>
+
+<script>
+  // Local time in Lahore for the availability line
+  const clock = document.getElementById('clock');
+  const fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Karachi', hour: '2-digit', minute: '2-digit' });
+  const tick = () => { clock.textContent = fmt.format(new Date()); };
+  tick();
+  setInterval(tick, 30000);
+  // Screens gallery: banners open the full set of mockups for each project
+  const P = 'assets/projects/', SH = 'assets/shots/';
+  const seq = (dir, n) => Array.from({ length: n }, (_, i) => `${P}${dir}/${String(i + 1).padStart(2, '0')}.jpg`);
+  const projects = {
+    trucking:  { title: 'Trucking Tracker', repo: 'trucking-tracker', phone: true,
+                 shots: ['truck-1', 'truck-2', 'truck-home', 'truck-vehicle', 'truck-route', 'truck-11', 'truck-confirm', 'truck-14'].map(f => `${SH}${f}.jpg`) },
+    aerotalk:  { title: 'AeroTalk', repo: 'AeroTalk-Chat-Messanger-App', shots: seq('aerotalk', 4) },
+    bookshelf: { title: 'My Book Shelf', repo: 'My-Book-Shelf-App', shots: seq('bookshelf', 20) },
+    sneaker:   { title: 'Sneaker Store', repo: 'Sneaker-App', shots: seq('sneaker', 7) },
+    velour:    { title: 'Velour', repo: 'Velour-App', shots: seq('velour', 12) },
+    qr:        { title: 'QR Ustaad', repo: 'QRUstaad-App', shots: seq('qr', 5) },
+    bakery:    { title: 'Sweet Spot Bakery', repo: 'Bakery-App', shots: seq('bakery', 4) },
+    todo:      { title: 'To-do list', repo: 'Todo-List-App', shots: seq('todo', 6) },
+    techstore: { title: 'Tech Store', repo: 'Techstore-App', phone: true,
+                 shots: ['tech-1', 'tech-2', 'tech-home', 'tech-product', 'tech-5', 'tech-6'].map(f => `${SH}${f}.jpg`) },
+  };
+  const dlg = document.getElementById('gallery');
+  const strip = dlg.querySelector('.gallery-strip');
+  document.querySelectorAll('[data-gallery]').forEach(el => el.addEventListener('click', () => {
+    const p = projects[el.dataset.gallery];
+    dlg.querySelector('#gallery-title').textContent = p.title;
+    dlg.querySelector('.gallery-count').textContent = `${p.shots.length} screens`;
+    dlg.querySelector('.gallery-repo').href = `https://github.com/Talha511/${p.repo}`;
+    strip.className = 'gallery-strip' + (p.phone ? ' is-phone' : '');
+    strip.innerHTML = p.shots.map((src, i) =>
+      `<figure class="${p.phone ? 'phone' : 'mock'}"><img src="${src}" alt="${p.title} screen ${i + 1}" loading="lazy"></figure>`).join('');
+    strip.scrollLeft = 0;
+    dlg.showModal();
+  }));
+  dlg.querySelector('.gallery-close').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+</script>
+</body>
+</html>
